@@ -114,6 +114,30 @@ h2 { font-size: clamp(1.9rem, 4vw, 2.9rem); font-weight: 800; color: var(--navy)
 .chip { font-size: .86rem; font-weight: 700; color: #dcecfa; padding: 8px 14px; border-radius: 999px; border: 1px solid rgba(255,255,255,.2); background: rgba(255,255,255,.06); }
 .chip::before { content: ""; display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--gold); margin-right: 9px; vertical-align: 1px; }
 .hero-visual { position: relative; min-height: 380px; }
+/* Escolha do sistema no topo da home: empreendimentos imobiliários × SKL Processos */
+.escolha-wrap { position: relative; margin-bottom: clamp(30px, 5vw, 52px); }
+.escolha-titulo { margin: 0 0 12px; font-size: .78rem; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: var(--gold); }
+.escolha-produtos:not([hidden]) { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.escolha:not([hidden]) { display: flex; align-items: center; gap: 16px; padding: 18px 22px; border-radius: var(--radius); text-decoration: none; color: #fff;
+  border: 1px solid rgba(255,255,255,.18); background: rgba(255,255,255,.06); transition: transform .2s ease, background .2s ease, border-color .2s ease; }
+.escolha:not([hidden]):hover { transform: translateY(-2px); background: rgba(255,255,255,.11); }
+.escolha--imob:not([hidden]) { border-color: rgba(41,171,226,.75); box-shadow: inset 0 0 0 1px rgba(41,171,226,.35); }
+.escolha--proc:not([hidden]) { background: linear-gradient(135deg, rgba(46,107,63,.85), rgba(31,77,46,.85)); border-color: rgba(232,213,163,.55); }
+.escolha--proc:not([hidden]):hover { background: linear-gradient(135deg, rgba(56,128,76,.92), rgba(31,77,46,.92)); }
+.escolha-icone { flex: none; width: 48px; height: 48px; border-radius: 14px; display: grid; place-items: center; background: linear-gradient(135deg, var(--blue), var(--cyan)); }
+.escolha--proc .escolha-icone { background: linear-gradient(135deg, #e8d5a3, #d9a21b); }
+.escolha-icone svg { width: 26px; height: 26px; stroke: #fff; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.escolha--proc .escolha-icone svg { stroke: #1f4d2e; }
+.escolha-texto { flex: 1; min-width: 0; }
+.escolha-texto b { display: block; font-size: clamp(1.02rem, 1.6vw, 1.2rem); line-height: 1.25; }
+.escolha-texto small { display: block; margin-top: 3px; color: #c3d6e8; font-size: .9rem; line-height: 1.35; }
+.escolha--proc .escolha-texto small { color: #e8efe1; }
+.escolha-seta { flex: none; font-size: 1.3rem; font-weight: 800; color: var(--gold); }
+@media (max-width: 760px) {
+  .escolha-produtos:not([hidden]) { grid-template-columns: 1fr; gap: 10px; }
+  .escolha:not([hidden]) { padding: 14px 16px; gap: 12px; }
+  .escolha-icone { width: 42px; height: 42px; border-radius: 12px; }
+}
 .hero-visual .tablet { width: 100%; }
 .hero-visual .phone { position: absolute; width: 37%; left: -7%; bottom: -10%; }
 
