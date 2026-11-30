@@ -175,6 +175,18 @@
     });
   }
 
+  // Tela de entrada da home: "Empreendimentos imobiliários" fecha a tela e mostra a home; os outros botões são links
+  var entrada = document.getElementById("entrada");
+  if (entrada) {
+    entrada.querySelectorAll("[data-entrar]").forEach(function (b) {
+      b.addEventListener("click", function (e) {
+        e.preventDefault();
+        entrada.classList.add("saindo");
+        setTimeout(function () { document.documentElement.classList.remove("com-escolha"); entrada.classList.remove("saindo"); window.scrollTo(0, 0); }, 420);
+      });
+    });
+  }
+
   var itens = document.querySelectorAll(".reveal");
   if (!("IntersectionObserver" in window)) {
     itens.forEach(function (el) { el.classList.add("in"); });

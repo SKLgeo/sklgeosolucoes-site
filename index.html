@@ -22,6 +22,7 @@
 <meta property="og:image" content="https://sklgeosolucoes.com.br/assets/og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <script>document.documentElement.className += ' js';</script>
+<script>if (!location.hash && !/[?&]direto/.test(location.search)) document.documentElement.className += ' com-escolha';</script>
 <link rel="stylesheet" href="style.css">
 <script type="application/ld+json">
 {
@@ -40,6 +41,29 @@
 <!--FAQ-LD--><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Preciso instalar algo ou ter um servidor?","acceptedAnswer":{"@type":"Answer","text":"Não há servidor local: a plataforma roda na nuvem e a equipe só faz login. A Central de Vendas tem aplicativo para computador (Windows) e para tablet e celular Android. O corretor usa por link, no iPhone, no Android e no computador; no iPhone pode ser instalado na tela inicial como aplicativo web (não é aplicativo de loja)."}},{"@type":"Question","name":"Preciso abandonar o CRM que já uso?","acceptedAnswer":{"@type":"Answer","text":"Não. Onde existe integração, o CRM continua sendo a fonte oficial de gestão, e a SKL entrega esses dados como uma ferramenta visual e operacional. Quem não usa CRM opera normalmente com a base própria da plataforma."}},{"@type":"Question","name":"Funciona para loteamento, prédio e aluguel?","acceptedAnswer":{"@type":"Answer","text":"Sim, para os três. Loteamentos com quadras, lotes, medidas e memorial; prédios com torres, andares, plantas e acabamentos; e a Gestão imobiliária (CRM de venda e locação e administração de aluguéis) para imobiliárias. Vários empreendimentos podem ficar no mesmo login, cada um isolado do outro."}},{"@type":"Question","name":"Como funciona o controle de reservas?","acceptedAnswer":{"@type":"Answer","text":"O corretor faz um pedido por imóvel; a Central tem 20 minutos para responder; aprovada, a reserva dura 2 horas para concluir a venda; se não concluir, o imóvel volta a Disponível e aquele corretor fica 24 horas sem reservá-lo. Esses tempos são o padrão sugerido e podem ser ajustados por empreendimento."}},{"@type":"Question","name":"Como ficam a segurança e a LGPD?","acceptedAnswer":{"@type":"Answer","text":"Cada pessoa tem login individual e permissões aplicadas no próprio banco de dados, e toda alteração fica na auditoria (quem, quando e o quê). Os recursos são projetados para apoiar o tratamento de dados conforme as políticas da empresa e a LGPD."}},{"@type":"Question","name":"Como é a contratação e a implantação?","acceptedAnswer":{"@type":"Answer","text":"Começa com uma conversa e uma demonstração ao vivo. Depois vem a proposta, a configuração do ambiente, a carga dos dados, o treinamento da Central e dos corretores e o acompanhamento nos primeiros dias em operação."}},{"@type":"Question","name":"Posso ver funcionando antes de decidir?","acceptedAnswer":{"@type":"Answer","text":"Sim. Agendamos uma demonstração ao vivo, com o aplicativo em funcionamento, e você recebe uma proposta sob medida para a sua operação."}}]}</script><!--/FAQ-LD-->
 </head>
 <body>
+<!-- TELA DE ENTRADA: escolha do sistema (para um produto novo, acrescente um <a class="entrada-opcao">) -->
+<div class="entrada" id="entrada" role="region" aria-label="Escolha o sistema">
+  <div class="entrada-centro">
+    <img class="entrada-logo" src="assets/logo.webp" width="96" height="96" alt="">
+    <p class="entrada-marca">SKL <span>Geo Soluções</span></p>
+    <h2 class="entrada-titulo">Escolha o sistema</h2>
+    <nav class="entrada-opcoes" aria-label="Sistemas da SKL">
+      <a class="entrada-opcao entrada-opcao--imob" href="#topo" data-entrar>
+        <span class="entrada-icone" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></span>
+        <b>Empreendimentos imobiliários</b>
+        <small>Loteamentos, prédios, construtoras e imobiliárias</small>
+        <span class="entrada-ir">Entrar →</span>
+      </a>
+      <a class="entrada-opcao entrada-opcao--proc" href="sistema-para-agrimensura-e-meio-ambiente.html">
+        <span class="entrada-icone" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-6-5.6-6-10.2a6 6 0 0 1 12 0C18 15.4 12 21 12 21z"/><circle cx="12" cy="10.8" r="2.2"/></svg></span>
+        <b>Gestão de processos rurais e ambientais</b>
+        <small>SKL Processos: agrimensura, regularização e meio ambiente</small>
+        <span class="entrada-ir">Entrar →</span>
+      </a>
+    </nav>
+    <p class="entrada-contato">Dúvidas? <a href="https://wa.me/5566992737646?text=Ol%C3%A1%21%20Quero%20conhecer%20os%20sistemas%20da%20SKL." target="_blank" rel="noopener">Fale no WhatsApp</a></p>
+  </div>
+</div>
 <a class="skip" href="#conteudo">Ir para o conteúdo</a>
 
 <header class="site-header" id="topo">
@@ -79,23 +103,9 @@
 
 <!-- ABERTURA -->
 <section class="hero">
-  <div class="wrap escolha-wrap">
-    <p class="escolha-titulo">Escolha o seu sistema</p>
-    <nav class="escolha-produtos" aria-label="Escolha o sistema">
-      <a class="escolha escolha--imob" href="#solucao" aria-current="true">
-        <span class="escolha-icone" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></span>
-        <span class="escolha-texto"><b>Empreendimentos imobiliários</b><small>Loteamentos, prédios, construtoras e imobiliárias</small></span>
-        <span class="escolha-seta" aria-hidden="true">↓</span>
-      </a>
-      <a class="escolha escolha--proc" href="sistema-para-agrimensura-e-meio-ambiente.html">
-        <span class="escolha-icone" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-6-5.6-6-10.2a6 6 0 0 1 12 0C18 15.4 12 21 12 21z"/><circle cx="12" cy="10.8" r="2.2"/></svg></span>
-        <span class="escolha-texto"><b>Gestão de processos rurais e ambientais</b><small>SKL Processos: agrimensura, regularização e meio ambiente</small></span>
-        <span class="escolha-seta" aria-hidden="true">→</span>
-      </a>
-    </nav>
-  </div>
   <div class="wrap hero-grid">
     <div>
+      <a class="trocar-sistema" href="index.html">⇄ Trocar de sistema</a>
       <span class="eyebrow">Sistema de gestão para empreendimentos imobiliários</span>
       <h1>Do mapa à reserva, <em>em um único ambiente.</em></h1>
       <p class="sub">Plataforma de operação comercial e gestão visual de empreendimentos, entregue com o nome, a logo e as cores da sua empresa — sozinha ou integrada ao CRM que você já usa. Acesso por iPhone, Android e computador.</p>
