@@ -515,6 +515,11 @@ html.com-escolha .entrada { display: flex; }
 .entrada-opcao--proc .entrada-icone { background: linear-gradient(135deg, #e8d5a3, #d9a21b); }
 .entrada-icone svg { width: 30px; height: 30px; stroke: #fff; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .entrada-opcao--proc .entrada-icone svg { stroke: #1f4d2e; }
+.entrada-opcao--ges:not([hidden]) { border-color: rgba(240,170,120,.6); background: linear-gradient(160deg, rgba(196,98,45,.55), rgba(92,42,22,.7)); }
+.entrada-opcao--ges .entrada-icone { background: linear-gradient(135deg, #ffd2a8, #f08a3c); }
+.entrada-opcao--ges .entrada-icone svg { stroke: #5c2a16; }
+.entrada-outros { margin: 22px 0 0; color: #d3e2ef; font-size: 1rem; }
+.entrada-outros a { color: var(--gold); font-weight: 800; }
 .entrada-opcao b { font-size: clamp(1.2rem, 2.2vw, 1.45rem); line-height: 1.25; }
 .entrada-opcao small { color: #d3e2ef; font-size: .98rem; line-height: 1.45; }
 .entrada-ir { margin-top: 12px; font-weight: 800; color: var(--gold); }
